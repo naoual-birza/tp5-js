@@ -1,0 +1,65 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>TP - Manipulation du DOM</title>
+
+  <!-- Lien CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="titre-principal">Bienvenue sur la page TP</h1>
+
+  <div id="container">
+    <p>Paragraphe introductif hors bloc.</p>
+
+    <div id="bloc">
+      <span class="etiquette">Bloc principal</span>
+
+      <p class="para">Paragraphe A dans le bloc</p>
+      <p class="para">Paragraphe B dans le bloc</p>
+      <p class="para emphase">Paragraphe C dans le bloc (emphase)</p>
+    </div>
+
+    <!-- Zone pour ajout dynamique -->
+    <div id="zone-ajout"></div>
+  </div>
+
+  <!-- Boutons -->
+  <button id="btn-action">Cliquez ici</button>
+  <button onclick="cacherBloc()">Cacher</button>
+  <button onclick="montrerBloc()">Afficher</button>
+
+  <!-- Partie interactive (Exercice 4.4) -->
+  <br><br>
+  <input type="text" id="champ-texte" placeholder="Ecrire quelque chose">
+  <button id="btn-ajouter">Ajouter</button>
+
+
+
+  
+<!--exercice 2.4-->
+<button id="btn-cacher">Cacher</button>
+<button id="btn-afficher">Afficher</button>
+  <ul id="ma-liste"></ul>
+  <!--exercice 4.4-->
+  document.addEventListener("DOMContentLoaded", function () {
+
+  const btn = document.getElementById("btn-action");
+
+  btn.addEventListener("click", function () {
+    console.log("DOM prêt !");
+  });
+
+});
+
+
+  
+  <!-- Lien JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+```
